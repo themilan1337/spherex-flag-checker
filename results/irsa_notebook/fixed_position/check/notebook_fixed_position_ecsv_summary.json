@@ -1,0 +1,28 @@
+{
+  "points": 240,
+  "clean": 212,
+  "warning": 27,
+  "DICHROIC": 1,
+  "FIT_ERROR": 0,
+  "clean_but_fit_ql_high": 0,
+  "clean_but_low_snr": 0,
+  "dichroic_flag_outside_d3_d4": 0,
+  "median_fit_ql_all": 1.018095076084137,
+  "median_fit_ql_clean": 1.0288687348365784,
+  "thresholds": {
+    "fit_ql_max": 2.0,
+    "snr_min": 3.0
+  },
+  "bit_counts": {
+    "TRANSIENT": 15,
+    "SUR_ERROR": 13,
+    "NONFUNC": 8,
+    "DICHROIC": 1,
+    "COLD": 1,
+    "PERSIST": 1,
+    "SOURCE": 240,
+    "HALO": 19,
+    "CONTAINS_BAD_PIXEL": 28
+  },
+  "input": "spherex_spectrum_ra149.7728_dec30.2069.ecsv"
+}

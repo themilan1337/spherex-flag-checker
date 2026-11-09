@@ -1,0 +1,4 @@
+status,key,det_id,wavelength_old,wavelength_new,flags_old,flags_new,class_old,class_new,bits_gained,bits_lost,flux_ratio_new_over_old
+changed,lvf202545201051332,2.0,1.561339020729065,1.561339020729065,4565499904,2097152,warning,clean,,CONTAINS_BAD_PIXEL;HALO,1.0083932270322968
+changed,lvf202618101038545,5.0,4.2161030769348145,4.2161030769348145,2097152,4297195520,clean,warning,CONTAINS_BAD_PIXEL;PERSIST,,1.0081125633869303
+only_old,lvf202618201031025,5.0,4.436627388000488,nan,2097152,-1,clean,,,,nan

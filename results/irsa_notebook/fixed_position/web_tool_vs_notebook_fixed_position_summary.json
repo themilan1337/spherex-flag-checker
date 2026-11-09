@@ -1,0 +1,59 @@
+{
+  "old_label": "web_Tool_DR1",
+  "new_label": "notebook_fixed_position",
+  "pairing": "lvf id",
+  "old_points": 241,
+  "new_points": 240,
+  "paired": 240,
+  "flags_identical": 240,
+  "flags_changed": 0,
+  "only_old": 1,
+  "only_new": 0,
+  "classes_old": {
+    "clean": 213,
+    "warning": 27,
+    "DICHROIC": 1,
+    "FIT_ERROR": 0
+  },
+  "classes_new": {
+    "clean": 212,
+    "warning": 27,
+    "DICHROIC": 1,
+    "FIT_ERROR": 0
+  },
+  "class_transitions": {},
+  "bits_gained": {},
+  "bits_lost": {},
+  "bits_old": {
+    "COLD": 1,
+    "CONTAINS_BAD_PIXEL": 28,
+    "DICHROIC": 1,
+    "HALO": 19,
+    "NONFUNC": 8,
+    "PERSIST": 1,
+    "SOURCE": 241,
+    "SUR_ERROR": 13,
+    "TRANSIENT": 15
+  },
+  "bits_new": {
+    "COLD": 1,
+    "CONTAINS_BAD_PIXEL": 28,
+    "DICHROIC": 1,
+    "HALO": 19,
+    "NONFUNC": 8,
+    "PERSIST": 1,
+    "SOURCE": 240,
+    "SUR_ERROR": 13,
+    "TRANSIENT": 15
+  },
+  "bits_only_in_new": [],
+  "bits_only_in_old": [],
+  "wavelength_shift_um_max_abs": 0.0,
+  "flux_ratio_new_over_old": {
+    "median": 1.0,
+    "p10": 1.0,
+    "p90": 1.0
+  },
+  "old_input": "tool_output_149.7728_30.2069_dr1.xml",
+  "new_input": "spherex_spectrum_ra149.7728_dec30.2069.ecsv"
+}

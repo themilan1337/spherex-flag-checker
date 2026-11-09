@@ -1,0 +1,121 @@
+{
+  "tool_file": "tool_output_149.7728_30.2069_dr1.xml",
+  "notebook_file": "spherex_spectrum_ra149.7728_dec30.2069.ecsv",
+  "tool_target_position_deg": [
+    149.7728,
+    30.2069
+  ],
+  "notebook_target_position_deg": [
+    149.7728,
+    30.2069
+  ],
+  "flags": {
+    "pairing": "lvf id",
+    "old_points": 241,
+    "new_points": 240,
+    "paired": 240,
+    "flags_identical": 240,
+    "flags_changed": 0,
+    "only_old": 1,
+    "only_new": 0,
+    "classes_old": {
+      "clean": 213,
+      "warning": 27,
+      "DICHROIC": 1,
+      "FIT_ERROR": 0
+    },
+    "classes_new": {
+      "clean": 212,
+      "warning": 27,
+      "DICHROIC": 1,
+      "FIT_ERROR": 0
+    },
+    "class_transitions": {},
+    "bits_gained": {},
+    "bits_lost": {}
+  },
+  "differences_on_shared_points": {
+    "flux_ratio_notebook_over_tool": {
+      "rms": 1.0,
+      "n": 240,
+      "median": 1.0,
+      "p10": 1.0,
+      "p90": 1.0,
+      "max_abs": 1.0
+    },
+    "flux_difference_in_units_of_tool_flux_err": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "flux_err_ratio_notebook_over_tool": {
+      "rms": 1.0,
+      "n": 240,
+      "median": 1.0,
+      "p10": 1.0,
+      "p90": 1.0,
+      "max_abs": 1.0
+    },
+    "fit_ql_difference_notebook_minus_tool": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "flux_bkg_difference_uJy": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "wavelength_difference_um": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "x_image_difference_pix": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "y_image_difference_pix": {
+      "rms": 0.0,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.0
+    },
+    "flux_differs_by_more_than_1_percent": 0,
+    "flux_differs_by_more_than_5_percent": 0
+  },
+  "points_only_in_tool_file": [
+    {
+      "lvf_id": 202618201031025,
+      "obs_publisher_did": "ivo://irsa.ipac/spherex_dr1?2026W18_2A_0310_2/D5",
+      "det_id": 5,
+      "wavelength_um": 4.436627388000488,
+      "x_image": 197.13555908203125,
+      "y_image": 1.2708826065063477,
+      "flags": 2097152,
+      "flag_names": [
+        "SOURCE"
+      ]
+    }
+  ],
+  "points_only_in_notebook_file": [],
+  "changed_points": []
+}

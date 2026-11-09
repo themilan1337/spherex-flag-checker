@@ -1,0 +1,8 @@
+web_Tool_DR1: 241 points; notebook_DR1: 240 points (paired by lvf id).
+Paired: 240. Flags identical: 238. Flags changed: 2.
+Only in web_Tool_DR1: 1. Only in notebook_DR1: 0.
+Classes web_Tool_DR1: clean 213, warning 27, DICHROIC 1, FIT_ERROR 0.
+Classes notebook_DR1: clean 212, warning 27, DICHROIC 1, FIT_ERROR 0.
+Bits gained in notebook_DR1 (points): CONTAINS_BAD_PIXEL 1, PERSIST 1.
+Bits lost in notebook_DR1 (points): CONTAINS_BAD_PIXEL 1, HALO 1.
+Class changes of paired points: clean -> warning 1, warning -> clean 1.

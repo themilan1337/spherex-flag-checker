@@ -1,0 +1,5 @@
+web_Tool_DR1: 241 points; notebook_fixed_position: 240 points (paired by lvf id).
+Paired: 240. Flags identical: 240. Flags changed: 0.
+Only in web_Tool_DR1: 1. Only in notebook_fixed_position: 0.
+Classes web_Tool_DR1: clean 213, warning 27, DICHROIC 1, FIT_ERROR 0.
+Classes notebook_fixed_position: clean 212, warning 27, DICHROIC 1, FIT_ERROR 0.

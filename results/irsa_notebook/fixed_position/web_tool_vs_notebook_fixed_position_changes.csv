@@ -1,0 +1,2 @@
+status,key,det_id,wavelength_old,wavelength_new,flags_old,flags_new,class_old,class_new,bits_gained,bits_lost,flux_ratio_new_over_old
+only_old,lvf202618201031025,5.0,4.436627388000488,nan,2097152,-1,clean,,,,nan

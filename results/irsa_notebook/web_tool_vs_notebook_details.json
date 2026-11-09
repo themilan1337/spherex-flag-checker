@@ -1,0 +1,159 @@
+{
+  "tool_file": "tool_output_149.7728_30.2069_dr1.xml",
+  "notebook_file": "spherex_spectrum_ra149.7728_dec30.2069.ecsv",
+  "tool_target_position_deg": [
+    149.7728,
+    30.2069
+  ],
+  "notebook_target_position_deg": [
+    149.7726667979971,
+    30.206931846413536
+  ],
+  "flags": {
+    "pairing": "lvf id",
+    "old_points": 241,
+    "new_points": 240,
+    "paired": 240,
+    "flags_identical": 238,
+    "flags_changed": 2,
+    "only_old": 1,
+    "only_new": 0,
+    "classes_old": {
+      "clean": 213,
+      "warning": 27,
+      "DICHROIC": 1,
+      "FIT_ERROR": 0
+    },
+    "classes_new": {
+      "clean": 212,
+      "warning": 27,
+      "DICHROIC": 1,
+      "FIT_ERROR": 0
+    },
+    "class_transitions": {
+      "clean -> warning": 1,
+      "warning -> clean": 1
+    },
+    "bits_gained": {
+      "CONTAINS_BAD_PIXEL": 1,
+      "PERSIST": 1
+    },
+    "bits_lost": {
+      "CONTAINS_BAD_PIXEL": 1,
+      "HALO": 1
+    }
+  },
+  "differences_on_shared_points": {
+    "flux_ratio_notebook_over_tool": {
+      "rms": 1.0118123420140535,
+      "n": 240,
+      "median": 1.009863736249396,
+      "p10": 0.9865955886330143,
+      "p90": 1.032132192117406,
+      "max_abs": 1.4546730922797853
+    },
+    "flux_difference_in_units_of_tool_flux_err": {
+      "rms": 0.4223274975537987,
+      "n": 240,
+      "median": 0.17935380354438568,
+      "p10": -0.11483777899321959,
+      "p90": 0.6258403154425015,
+      "max_abs": 2.117732327980759
+    },
+    "flux_err_ratio_notebook_over_tool": {
+      "rms": 1.0073246635704827,
+      "n": 240,
+      "median": 1.0072085744325687,
+      "p10": 0.9918043055276924,
+      "p90": 1.0224569578259386,
+      "max_abs": 1.1569456829987983
+    },
+    "fit_ql_difference_notebook_minus_tool": {
+      "rms": 0.266988481042981,
+      "n": 240,
+      "median": -0.08521905541419983,
+      "p10": -0.4765699505805969,
+      "p90": 0.06326486468315123,
+      "max_abs": 0.822822630405426
+    },
+    "flux_bkg_difference_uJy": {
+      "rms": 0.000411825559427696,
+      "n": 240,
+      "median": -4.7013163566589355e-05,
+      "p10": -0.0003096923232078552,
+      "p90": 0.00018414258956909178,
+      "max_abs": 0.005354136228561401
+    },
+    "wavelength_difference_um": {
+      "rms": 6.285065037523183e-05,
+      "n": 240,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0,
+      "max_abs": 0.000804901123046875
+    },
+    "x_image_difference_pix": {
+      "rms": 0.06938030026709142,
+      "n": 240,
+      "median": -0.0689697265625,
+      "p10": -0.06961212158203126,
+      "p90": 0.0697021484375,
+      "max_abs": 0.069976806640625
+    },
+    "y_image_difference_pix": {
+      "rms": 0.008323705950748625,
+      "n": 240,
+      "median": 0.0037841796875,
+      "p10": -0.008544921875,
+      "p90": 0.01239013671875,
+      "max_abs": 0.0125732421875
+    },
+    "flux_differs_by_more_than_1_percent": 149,
+    "flux_differs_by_more_than_5_percent": 10
+  },
+  "points_only_in_tool_file": [
+    {
+      "lvf_id": 202618201031025,
+      "obs_publisher_did": "ivo://irsa.ipac/spherex_dr1?2026W18_2A_0310_2/D5",
+      "det_id": 5,
+      "wavelength_um": 4.436627388000488,
+      "x_image": 197.13555908203125,
+      "y_image": 1.2708826065063477,
+      "flags": 2097152,
+      "flag_names": [
+        "SOURCE"
+      ]
+    }
+  ],
+  "points_only_in_notebook_file": [],
+  "changed_points": [
+    {
+      "status": "changed",
+      "key": "lvf202545201051332",
+      "det_id": 2.0,
+      "wavelength_old": 1.561339020729065,
+      "wavelength_new": 1.561339020729065,
+      "flags_old": 4565499904,
+      "flags_new": 2097152,
+      "class_old": "warning",
+      "class_new": "clean",
+      "bits_gained": "",
+      "bits_lost": "CONTAINS_BAD_PIXEL;HALO",
+      "flux_ratio_new_over_old": 1.0083932270322968
+    },
+    {
+      "status": "changed",
+      "key": "lvf202618101038545",
+      "det_id": 5.0,
+      "wavelength_old": 4.2161030769348145,
+      "wavelength_new": 4.2161030769348145,
+      "flags_old": 2097152,
+      "flags_new": 4297195520,
+      "class_old": "clean",
+      "class_new": "warning",
+      "bits_gained": "CONTAINS_BAD_PIXEL;PERSIST",
+      "bits_lost": "",
+      "flux_ratio_new_over_old": 1.0081125633869303
+    }
+  ]
+}
